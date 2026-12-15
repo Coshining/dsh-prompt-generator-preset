@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-prompt-generator-preset",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Prompt generator agent preset: turns an idea into a ready-to-use prompt for AI assistants.",
+  "license": "MIT",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "skills",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
